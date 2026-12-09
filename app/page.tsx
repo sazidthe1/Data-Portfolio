@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, BarChart3, Database, FileBarChart2, Workflow, CheckCircle2, Mail, Globe2, ShieldCheck, Search, BrainCircuit, MessageSquareText } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BarChart3, Database, FileBarChart2, Workflow, CheckCircle2, Mail, Globe2 } from "lucide-react";
 
 const services = [
   {icon:BarChart3,title:"Data Analytics & Business Intelligence",text:"Decision-ready dashboards, performance analysis and clear recommendations.",items:["Power BI dashboard development","SQL & Python analysis","KPI design and visualisation"]},
