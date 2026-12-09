@@ -1,4 +1,7 @@
-import { ArrowRight, ArrowUpRight, BarChart3, Database, FileBarChart2, Workflow, CheckCircle2, Mail, Globe2 } from "lucide-react";
+"use client";
+
+import { useState } from "react";
+import { ArrowRight, ArrowUpRight, BarChart3, Database, FileBarChart2, Workflow, CheckCircle2, Mail, Globe2, Moon, Sun } from "lucide-react";
 
 const services = [
   {icon:BarChart3,title:"Data Analytics & Business Intelligence",text:"Decision-ready dashboards, performance analysis and clear recommendations.",items:["Power BI dashboard development","SQL & Python analysis","KPI design and visualisation"]},
@@ -20,12 +23,12 @@ const roles = [
 const stack=["Power BI","SQL","Python","Excel","Power Query","Tableau","Databricks","Microsoft Fabric"];
 
 export default function Home(){
- return <main>
-  <header className="sticky top-0 z-40 border-b border-slate-100 bg-white/95 backdrop-blur"><div className="container flex h-[72px] items-center justify-between">
-   <a href="#home" className="flex items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-xl bg-blue-800 text-sm font-black text-white">SI</span><span><b className="block text-sm">SAZIDUL ISLAM</b><small className="text-[9px] font-bold tracking-[.14em] text-slate-500">DATA & INFORMATION</small></span></a>
-   <nav className="hidden gap-7 text-xs font-bold text-slate-600 md:flex"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#contact">Contact</a></nav>
-   <a className="hidden rounded-lg bg-blue-700 px-4 py-3 text-xs font-bold text-white sm:inline-flex" href="#contact">Discuss a project ↗</a>
-   <a className="text-sm font-bold text-blue-700 md:hidden" href="#contact">Contact</a>
+ const [darkMode, setDarkMode] = useState(false);
+ return <main className={darkMode ? "dark-mode" : ""}>
+  <header className="site-header sticky top-0 z-40 border-b border-slate-100 bg-white/95 backdrop-blur"><div className="container flex h-[72px] items-center justify-between gap-4">
+   <a href="#home" className="flex shrink-0 items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-xl bg-blue-800 text-sm font-black text-white">SI</span><span><b className="block text-sm">SAZIDUL ISLAM</b><small className="text-[9px] font-bold tracking-[.14em] text-slate-500">DATA & INFORMATION</small></span></a>
+   <nav className="hidden items-center gap-7 text-xs font-bold text-slate-600 md:flex"><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#about">About</a></nav>
+   <div className="ml-auto flex shrink-0 items-center gap-2"><button type="button" onClick={() => setDarkMode(!darkMode)} aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"} title={darkMode ? "Switch to light mode" : "Switch to dark mode"} className="theme-toggle grid h-10 w-10 place-items-center rounded-lg border border-slate-200 text-slate-700">{darkMode ? <Sun size={17}/> : <Moon size={17}/>}</button><a className="rounded-lg bg-blue-700 px-3 py-3 text-[11px] font-bold text-white sm:px-4 sm:text-xs" href="#contact">Let’s connect <ArrowUpRight className="ml-1 inline" size={13}/></a></div>
   </div></header>
   <section id="home" className="relative overflow-hidden border-b border-slate-100"><div className="absolute inset-0 opacity-60" style={{backgroundImage:"linear-gradient(#2457c508 1px,transparent 1px),linear-gradient(90deg,#2457c508 1px,transparent 1px)",backgroundSize:"34px 34px"}}/><div className="container relative grid min-h-[610px] items-center gap-12 py-20 lg:grid-cols-[1.1fr_.9fr]">
    <div><span className="tag">DATA ANALYTICS · INFORMATION MANAGEMENT</span><h1 className="mt-7 max-w-3xl text-[clamp(42px,6vw,66px)] font-black leading-[1.04] tracking-[-.055em]">Turning data into <span className="text-blue-700">decisions.</span><br/>Information into impact.</h1><h2 className="mt-6 text-xl font-bold text-slate-700">Data Analytics & Information Management Consultant</h2><p className="copy mt-5">I help organisations make better decisions through clear analytics, reliable information systems and meaningful reporting — from humanitarian programmes and social research to business intelligence.</p><div className="mt-8 flex flex-wrap gap-3"><a className="btn" href="#work">Explore my work <ArrowRight size={15}/></a><a className="btn-outline" href="#contact">Let’s connect <ArrowUpRight size={15}/></a></div><div className="mt-9 flex flex-wrap gap-5 border-t border-slate-200 pt-5 text-xs font-semibold text-slate-500"><span><Globe2 className="mr-2 inline text-blue-700" size={15}/>Bangladesh · Remote / International</span><span><CheckCircle2 className="mr-2 inline text-emerald-600" size={15}/>Open to consulting opportunities</span></div></div>
