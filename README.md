@@ -1,6 +1,12 @@
 # Sazidul Islam — Data Analytics & Information Management Portfolio
 
-A responsive personal portfolio built with **Next.js**, **TypeScript**, and **Tailwind CSS**. It presents my work across data analytics, business intelligence, humanitarian information management, research, and programme reporting.
+A responsive personal portfolio built with **Next.js**, **TypeScript**, and **Tailwind CSS**.
+
+## Live site
+
+After the GitHub Pages workflow completes, the site will be available at:
+
+https://sazidthe1.github.io/Data-Portfolio/
 
 ## Run locally
 
@@ -13,30 +19,38 @@ npm run dev
 
 Open http://localhost:3000.
 
-## Production build
+## Build
 
 ```bash
 npm run build
-npm run start
 ```
+
+The project is configured with Next.js static export. The generated website is written to the `out/` directory.
+
+## Deploy with GitHub Pages
+
+A GitHub Actions workflow in `.github/workflows/deploy.yml` builds the site and publishes the `out/` directory whenever changes are pushed to `main`.
+
+In the repository settings, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow then handles publishing.
 
 ## Project structure
 
-- `app/page.tsx` — portfolio page and content
-- `app/layout.tsx` — site metadata and root layout
-- `app/globals.css` — responsive styling and visual system
+- `app/page.tsx` — portfolio content
+- `app/layout.tsx` — root layout and metadata
+- `app/globals.css` — styling
+- `next.config.ts` — static export and GitHub Pages base path
+- `.github/workflows/deploy.yml` — automated deployment
 
-## Before publishing
+## Before sharing publicly
 
-- Replace `YOUR_EMAIL@example.com` in `app/page.tsx` with the preferred contact email.
-- Replace `https://example.com` in `app/layout.tsx` with the final domain.
-- Verify all employment dates, titles, metrics, and project descriptions.
+- Replace `YOUR_EMAIL@example.com` in `app/page.tsx` with your preferred contact email.
+- Verify employment dates, titles, metrics, and project descriptions.
 - Replace illustrative case-study previews with approved, non-confidential work samples.
 - Add a CV PDF, favicon, and social preview image.
 
-## Deployment
+## Hosting limitation
 
-This is a Next.js application, not a plain static HTML site. Deploy it to a Next.js-compatible host such as Vercel, or configure a static export if the project is adapted for GitHub Pages. GitHub stores and versions the source code; it does not automatically run the Next.js server.
+GitHub Pages serves static files only. This deployment supports the current portfolio, but Next.js server-side rendering, API routes, and server actions are not available on GitHub Pages.
 
 ## Contact
 
