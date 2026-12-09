@@ -13,3 +13,18 @@ body { margin:0; color:var(--ink); background:#fff; font-family:Arial,Helvetica,
 .btn { display:inline-flex; align-items:center; gap:8px; padding:13px 18px; border-radius:9px; background:#2457c5; color:white; font-size:13px; font-weight:700; }
 .btn-outline { display:inline-flex; align-items:center; gap:8px; padding:12px 18px; border:1px solid #d8e0ed; border-radius:9px; color:#10213d; font-size:13px; font-weight:700; }
 @media(max-width:650px){.section{padding:64px 0}.container{width:calc(100% - 32px)}}
+
+/* Optional dark appearance toggled from the site header */
+.dark-mode { min-height:100vh; background:#0b1220; color:#e5e7eb; color-scheme:dark; }
+.dark-mode .site-header { background:rgba(11,18,32,.94); border-color:#263449; }
+.dark-mode .site-header a:not(.bg-blue-700) { color:#cbd5e1; }
+.dark-mode .site-header small { color:#94a3b8; }
+.dark-mode .section { background-color:#0b1220; }
+.dark-mode .bg-slate-50 { background-color:#111c2e; }
+.dark-mode .card { background:#111c2e; border-color:#263449; box-shadow:none; }
+.dark-mode .copy, .dark-mode .text-slate-500, .dark-mode .text-slate-600 { color:#a7b4c8; }
+.dark-mode .text-slate-900, .dark-mode .text-slate-700 { color:#e5e7eb; }
+.dark-mode .border-slate-100, .dark-mode .border-slate-200 { border-color:#263449; }
+.dark-mode .tag { background:#172b49; color:#bfdbfe; }
+.dark-mode .btn-outline { color:#e5e7eb; border-color:#40516a; }
+.dark-mode .theme-toggle { color:#fbbf24; border-color:#40516a; background:#172338; }
